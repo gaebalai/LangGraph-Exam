@@ -1,4 +1,4 @@
-# 🤖 LangGraph 교육교재 - AI학술 연구  지원 AI 어시스턴트 구축
+# 🤖 AI 연구지원 에이전트 자동화, LangGraph로 시작하기 (예제)
 
 AI를 사용하여 뭔가하고 싶다! 
 하지만 프로그래밍은 할 수 없고, 앱 개발은 힘들것같다고 생각하고 있지 않습니까?
@@ -35,3 +35,6 @@ AI를 사용하여 뭔가하고 싶다!
 ## 📄 라이센스
 
 MIT License
+
+(c)2025 JAEWOO, KIM. All Right Reserved. 
+Email. jaewoo@mdrules.dev
